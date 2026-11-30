@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   smoke:
-    uses: thyn-ai/security-toolchain/.github/workflows/security-smoke.yml@ffe2ae22078e7eef4cd5751a97650db4c8043dd1 # v0.1.17
+    uses: thyn-ai/security-toolchain/.github/workflows/security-smoke.yml@13c55bf12d9949bc19f4ff714bfad0d81e599ac5 # v0.1.18
     permissions:
       contents: read
     with:
